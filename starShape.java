@@ -98,8 +98,6 @@ public class Avg {
                 break;
             default:
                 System.out.println("Wrong choice!");
-                //Name:Abdullah Issa Al-Daarawish-(2020410031)
-                //lecturer Name:Dr.Jalal Al-Kaswani
         }
     }
 }
